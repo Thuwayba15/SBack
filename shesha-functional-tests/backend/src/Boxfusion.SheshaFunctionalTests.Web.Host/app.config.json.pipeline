@@ -1,0 +1,30 @@
+{
+  "ConnectionStrings": {
+    "Default": "#{connString}#",
+    "RabbitMqConnection": "#{rabbitMqConnection}#",
+    "BlobStorage": "#{blobStorage}#"
+  },
+  "App": {
+    "ServerRootAddress": "#{serverRootAddress}#",
+    "CorsOrigins": "#{corsOrigins}#"
+  },
+  "IsAzureEnvironment": true,
+  "HomeAffairsApi": {
+    "Address": "http://105.247.8.227/api/npridverification/"
+  },
+  "Authentication": {
+    "JwtBearer": {
+      "IsEnabled": "true",
+      "SecurityKey": "ZQJK9FR81M9NDCKX161B2L9RXDBHL7GS",
+      "Issuer": "Shesha",
+      "Audience": "Shesha"
+    }
+  },
+  "OpenApiInfo": {
+    "Title": "BoxfusionInventory Api",
+    "Version": "1.0"
+  },
+  "SheshaApp": {
+    "HomeUrl": "/"
+  }
+}

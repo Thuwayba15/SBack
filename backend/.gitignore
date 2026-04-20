@@ -1,0 +1,16 @@
+/.vs/*
+**/*.suo
+**/*.user
+**/*.bak
+**/*.orig
+**/UpgradeLog.htm
+**/bin/*
+**/obj/*
+**/App_Data/Logs/*
+**/ElmahLogs/*
+Logs
+/src/BoxFusion.SheshaPractice.Web.Host/web.config
+/src/BoxFusion.SheshaPractice.Web.Host/BoxFusion.SheshaPractice.Web.Core.xml
+/sh.exe.stackdump
+
+

@@ -1,0 +1,49 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    min-height: 100vh;
+    background: var(--off-white);
+    font-family: var(--font-sans);
+}
+
+body {
+    color: var(--navy);
+    background: var(--off-white);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+:root {
+    --font-sans: "Aptos", "Segoe UI Variable", "Segoe UI", sans-serif;
+    --font-playfair: "Playfair Display", Georgia, serif;
+    --navy: #0d1b2e;
+    --navy-mid: #162540;
+    --navy-light: #1e3150;
+    --amber: #e07b2a;
+    --amber-light: #f09040;
+    --amber-pale: #fdf0e4;
+    --amber-muted: #f5d9be;
+    --white: #ffffff;
+    --off-white: #f8f6f2;
+    --slate: #8a9ab5;
+    --slate-light: #c4cfde;
+    --border-light: rgba(224, 123, 42, 0.18);
+    --border-navy: rgba(255, 255, 255, 0.08);
+    --urgent: #c94040;
+    --priority: #e07b2a;
+    --routine: #2a7be0;
+}
+
+h1,
+h2,
+h3,
+h4,
+.medstream-display {
+    font-family: var(--font-playfair);
+}

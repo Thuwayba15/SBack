@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Frontend build output and caches
+.next/
+dist/
+build/
+coverage/
+
+# .NET build output
+bin/
+obj/
+
+# IDE/editor files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Local database/export artifacts
+*.bacpac
+*.backup
